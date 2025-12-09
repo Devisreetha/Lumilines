@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ink & Quill | Calligraphy Studio</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+
+    <style>
+        /* --- CSS STYLES --- */
+        :root {
+            --bg-color: #F9F7F2; /* Cream/Paper color */
+            --text-color: #333333; /* Charcoal */
+            --accent-color: #C5A059; /* Muted Gold */
+        }
+
+        body {
+            font-family: 'Lato', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 400;
+            letter-spacing: 1px;
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 2rem 5%;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 600;
+            font-style: italic;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-color);
+            margin-left: 2rem;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* Hero Section */
+        header {
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        header h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            font-style: italic;
+            color: #666;
+        }
+
+        /* Gallery Grid */
+        .gallery {
+            padding: 4rem 5%;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .gallery-item {
+            background-color: white;
+            padding: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .placeholder-img {
+            width: 100%;
+            height: 300px;
+            background-color: #e0e0e0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #888;
+        }
+
+        /* Services Section */
+        .services {
+            background-color: #fff;
+            padding: 4rem 5%;
+            text-align: center;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 30px;
+            background-color: var(--text-color);
+            color: #fff;
+            text-decoration: none;
+            border-radius: 2px;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background-color: var(--accent-color);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.8rem;
+            border-top: 1px solid #ddd;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Ink & Quill</div>
+        <div class="nav-links">
+            <a href="#gallery">Portfolio</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <header>
+        <h1>The Art of Letters</h1>
+        <p>Bespoke Calligraphy & Stationery Design</p>
+    </header>
+
+    <section id="gallery" class="gallery">
+        <div class="gallery-item">
+            <div class="placeholder-img">Image of Wedding Suite</div>
+            <h3>Wedding Suites</h3>
+        </div>
+        <div class="gallery-item">
+            <div class="placeholder-img">Image of Envelopes</div>
+            <h3>Envelope Addressing</h3>
+        </div>
+        <div class="gallery-item">
+            <div class="placeholder-img">Image of Vows</div>
+            <h3>Custom Vows</h3>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <h2>Bespoke Services</h2>
+        <p>From elegant wedding invitations to personalized commissions, I bring words to life using traditional dip-pen methods and modern sensibilities.</p>
+        <br>
+        <a href="mailto:yourname@email.com" class="btn">Inquire for Pricing</a>
+    </section>
+
+    <footer id="contact">
+        <p>&copy; 2025 Ink & Quill Calligraphy. Created with elegance.</p>
+    </footer>
+
+</body>
+</html>
